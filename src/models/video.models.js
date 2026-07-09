@@ -12,7 +12,8 @@ const videoSchema = new mongoose.Schema(
         },
         title :{
             type: String,
-            required: true
+            required: true,
+            index: true
         },
         discription: {
             type: String
@@ -30,7 +31,8 @@ const videoSchema = new mongoose.Schema(
         },
         owner: {
             type: mongoose.Schema.Types.ObjectId,
-            ref: "User"
+            ref: "User",
+            required: true
         },
     },
     { timestamps: true}
